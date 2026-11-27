@@ -32,7 +32,7 @@ public class MessageUtils {
                             TagResolver.resolver("prefix", (args, context) -> Tag.inserting(parse(Translations.PREFIX))),
                             TagResolver.resolver("github", (args, context) -> Tag.styling(ClickEvent.openUrl("https://github.com/Zypec/Particles/"))),
                             TagResolver.resolver("download", (args, context) -> Tag.styling(ClickEvent.openUrl("https://www.spigotmc.org/resources/99860/"))),
-                            TagResolver.resolver("wiki", (args, context) -> Tag.styling(ClickEvent.openUrl("https://treasurestore.gitbook.io/treasure-particles/")))
+                            TagResolver.resolver("wiki", (args, context) -> Tag.styling(ClickEvent.openUrl("https://zypec.gitbook.io/particles/")))
 
                     ).build()
             ).build();

@@ -24,6 +24,9 @@ public class Plugin extends AbstractPlugin {
     @Override
     public void onEnable() {
         Particles.setPlugin(this);
+        // Setting up disables the plugin when it can't run here (an unsupported server version, no
+        // database); there is nothing to register then.
+        if (!isEnabled()) return;
 
         // Commands & Listeners
         initializeCommands();

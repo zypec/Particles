@@ -76,7 +76,7 @@ permissions:
 
   # Effects' Permissions
   # Please check the effects.yml file if you want to add or remove permissions
-  # You can read the wiki page for detailed information: https://treasurestore.gitbook.io/treasure-particles/effects/basic-usage#permission
+  # You can read the wiki page for detailed information: https://zypec.gitbook.io/particles/effects/basic-usage#permission
   # -------------------------------------
   # Permission to access all the effects
   access-all-effects: "particles.access_all_effects"
